@@ -5,7 +5,7 @@ import { CadastroDialogHostBase } from '../../../shared/ui/cadastro-dialog-host/
 @Component({ selector: 'app-usuario-cadastro-dialog-page', template: '' })
 export class UsuarioCadastroDialogPage extends CadastroDialogHostBase {
   protected override readonly listaUrl = '/usuarios';
-  protected override readonly config = { width: '520px', height: 'auto' };
+  protected override readonly config = { width: '520px', height: '640px' };
 
   protected override async carregarComponente(): Promise<Type<unknown>> {
     const { UsuarioCadastroPage } = await import('./usuario-cadastro.page');
